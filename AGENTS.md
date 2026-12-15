@@ -222,3 +222,11 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 ## Related
 
 - [Default AGENTS.md](/reference/AGENTS.default)
+
+## 外向き操作の境界
+
+「外に出る操作」とは、機械外（ネットワーク越し）への送信・公開・書き込み（Web 検索・外部 API 参照・メール/通知送信・git push 等）を指します。参照系（検索・確認）はカテゴリごとに自動可否を定め、送信・公開・課金・push は都度確認を原則とします。push を自動化する場合は対象ブランチと秘密混入チェック（シークレットスキャン＋差分確認）を前提条件として明記してください。
+
+## 記憶ファイルの扱い
+
+記憶ファイル（`memory/`・`MEMORY.md`・状態ファイル）の変更は、既定でコミット/プッシュしません（個人情報・認証関連メモの混入を防ぐため、push 前に必ず差分を確認してください）。
