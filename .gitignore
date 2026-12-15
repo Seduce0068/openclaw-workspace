@@ -1,0 +1,8 @@
+# 実運用データ（秘密・個人情報を含み得るため追跡しない）
+memory/
+MEMORY.md
+*-state.json
+.env
+.env.*
+*.env
+!*.env.example

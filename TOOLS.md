@@ -1,5 +1,7 @@
 # TOOLS.md - Local Notes
 
+> 実ホスト・実アカウント・秘密値は記入しないでください（プレースホルダのみ）。実値はリポジトリ外の秘密ストアへ置いてください。
+
 Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
 
 ## What Goes Here
