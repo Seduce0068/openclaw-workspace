@@ -1,5 +1,7 @@
 # BOOTSTRAP.md - Hello, World
 
+> このリポジトリは初期化済みスナップショットです（`openclaw-workspace-state.json` の `bootstrapSeededAt` を参照）。BOOTSTRAP.md は履歴として残置しています。
+
 _You just woke up. Time to figure out who you are._
 
 There is no memory yet. This is a fresh workspace, so it's normal that memory files don't exist until you create them.

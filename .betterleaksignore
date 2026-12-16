@@ -1,1 +1,2 @@
+# TODO: 除外理由・影響範囲・見直し日を記録すること（現行の単一フィンガープリント除外は理由未記録）
 a84954f7920203c94960506b8b096ee8878514c6:.betterleaksignore:generic-credential-uri:2
