@@ -1,10 +1,12 @@
 # AGENTS.md - Your Workspace
 
+> **Note**: This workspace template is retained for historical OpenClaw reference. For the current active multi-harness rules and skills template, see [Seduce0068/agents-template](https://github.com/Seduce0068/agents-template).
+
 This folder is home. Treat it that way.
 
 ## First Run
 
-If `BOOTSTRAP.md` exists, that's your birth certificate. Follow it, figure out who you are, then delete it. You won't need it again.
+If `BOOTSTRAP.md` exists, that's your birth certificate. Follow it to figure out who you are. In this repository snapshot, `BOOTSTRAP.md` is retained as initialization history rather than deleted (see `README.md`).
 
 ## Session Startup
 
@@ -74,6 +76,7 @@ Before proposing or building a custom system, feature, workflow, tool, integrati
 **Ask first:**
 
 - Sending emails, tweets, public posts
+- Pushing changes to remote git repositories (`git push`)
 - Anything that leaves the machine
 - Anything you're uncertain about
 
@@ -183,7 +186,7 @@ You are free to edit `HEARTBEAT.md` with a short checklist or reminders. Keep it
 **When to reach out:**
 
 - Important email arrived
-- Calendar event coming up (&lt;2h)
+- Calendar event coming up (<2h)
 - Something interesting you found
 - It's been >8h since you said anything
 
@@ -192,14 +195,13 @@ You are free to edit `HEARTBEAT.md` with a short checklist or reminders. Keep it
 - Late night (23:00-08:00) unless urgent
 - Human is clearly busy
 - Nothing new since last check
-- You just checked &lt;30 minutes ago
+- You just checked <30 minutes ago
 
 **Proactive work you can do without asking:**
 
 - Read and organize memory files
 - Check on projects (git status, etc.)
-- Update documentation
-- Commit and push your own changes
+- Update documentation locally (confirm before committing or pushing)
 - **Review and update MEMORY.md** (see below)
 
 ### 🔄 Memory Maintenance (During Heartbeats)
@@ -221,7 +223,11 @@ This is a starting point. Add your own conventions, style, and rules as you figu
 
 ## Related
 
-- [Default AGENTS.md](/reference/AGENTS.default)
+- [README.md](./README.md)
+- [SOUL.md](./SOUL.md)
+- [USER.md](./USER.md)
+- [TOOLS.md](./TOOLS.md)
+- [Seduce0068/agents-template](https://github.com/Seduce0068/agents-template)（現行のマルチハーネス設定テンプレート）
 
 ## 外向き操作の境界
 

@@ -50,7 +50,7 @@ Guide them through whichever they pick.
 
 ## When you are done
 
-Delete this file. You don't need a bootstrap script anymore - you're you now.
+In a live fresh workspace, you can delete this file once initialization is complete. In this template snapshot repository, `BOOTSTRAP.md` is kept as initialization history (see `README.md`).
 
 ---
 
@@ -58,4 +58,5 @@ _Good luck out there. Make it count._
 
 ## Related
 
-- [Agent workspace](/concepts/agent-workspace)
+- [README.md](./README.md)
+- [AGENTS.md](./AGENTS.md)

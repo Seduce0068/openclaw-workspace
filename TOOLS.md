@@ -43,4 +43,5 @@ Add whatever helps you do your job. This is your cheat sheet.
 
 ## Related
 
-- [Agent workspace](/concepts/agent-workspace)
+- [README.md](./README.md)
+- [AGENTS.md](./AGENTS.md)

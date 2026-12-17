@@ -1,2 +1,4 @@
-# TODO: 除外理由・影響範囲・見直し日を記録すること（現行の単一フィンガープリント除外は理由未記録）
+# 除外理由: 旧コミット（a84954f7920203c94960506b8b096ee8878514c6）の .betterleaksignore 行自体に対する generic-credential-uri の誤検知（履歴走査時の再発防止）
+# 影響範囲: 対象コミットの .betterleaksignore 2 行目のみ（現行ツリーに実シークレットなし）
+# 見直し日: 2027-06-18（履歴再構成またはアーカイブ時に再確認）
 a84954f7920203c94960506b8b096ee8878514c6:.betterleaksignore:generic-credential-uri:2

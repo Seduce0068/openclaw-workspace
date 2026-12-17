@@ -24,4 +24,5 @@ Notes:
 
 ## Related
 
-- [Agent workspace](/concepts/agent-workspace)
+- [README.md](./README.md)
+- [AGENTS.md](./AGENTS.md)
