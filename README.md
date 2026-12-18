@@ -1,5 +1,7 @@
 # openclaw-workspace
 
+> **ステータス（2026-12 時点）**: このリポジトリは OpenClaw 検証時のワークスペース設定テンプレート（保管用）です。現行のマルチハーネス運用では使用しておらず、最新の共通ルール・スキル・設定テンプレートは [Seduce0068/agents-template](https://github.com/Seduce0068/agents-template)、公開リポジトリ全体の導線は [Seduce0068/showcase](https://github.com/Seduce0068/showcase) を参照してください。
+
 OpenClaw ワークスペースのテンプレート（`AGENTS.md` / `SOUL.md` / `IDENTITY.md` / `USER.md` / `TOOLS.md` ほか）です。
 
 ## 初期化
@@ -18,4 +20,4 @@ OpenClaw ワークスペースのテンプレート（`AGENTS.md` / `SOUL.md` / 
 
 - push 前にシークレットスキャンを実行する（`.github/workflows/secrets.yml`）
 - スキャン除外（`.betterleaksignore`）を変更する場合は理由と見直し日をコメントで記録する
-- 外向き操作（送信・公開・課金）はカテゴリごとに承認要否を `AGENTS.md` で確認する
+- 外向き操作（送信・公開・課金・`git push`）はカテゴリごとに承認要否を `AGENTS.md` で確認する
